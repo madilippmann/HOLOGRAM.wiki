@@ -1,3 +1,4 @@
+```
 const state = {
   session: {
     id: 1,
@@ -67,5 +68,6 @@ const state = {
       content: 'This is the content for comment 1
     }
   }
-}
+}```
+
 
