@@ -2,26 +2,16 @@
 ### CREATE
 > As a logged in user, I would like to make a post so that I can share my life with everyone.
 #### Acceptance Criteria: I should be able to...
-* Click a button that takes me to a 'create new post' form
-* Upload my picture/video
+* Click a button on the home/feed page that takes me to a 'create new post' form
+* Click a button on my user page that takes me to a 'create new post' form
+* Choose the picture/video that I want to post
+* Know whenever the picture/video is done loading (uploading to S3)
 * Enter in a caption for the post
-* Receive error messages if I type too many characters or do something wrong
-* Click a button to cancel the upload if needed
+* Receive error messages if I type too many characters for my caption
+* Click a button to cancel the upload if needed and get redirected back to the page I came from
 * Click a button that uploads my post when I'm done
-* See my new post on my feed (redirect to feed after submission)
-
-
-
-
-#### Acceptance Criteria: I should be able to...
-* Click a button that takes me to a 'create new post' form, where I can upload my picture/video, and caption for the post
-* Receive error messages if I type too many characters or do something wrong
-* Click a button to cancel the upload if needed
-* Click a button that uploads my post when I'm done
-* See my new post on my feed (redirect to feed after submission)
-
-
-
+* See my new post on my feed after getting redirected to the feed
+* See the new post on my profile page
 
 ### READ
 > As a logged in user, I want to be able to see all posts.
