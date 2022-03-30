@@ -16,12 +16,11 @@ _Individual post's page_
 ### `/posts/new`
 _Page for uploading a new post_
 
-### `/explore`
-
 ### `/threads/:threadId`
 _Page for individual message_
 
 ### `/:handle/settings`
 _User's settings_
 
-
+### `/search/:searchQuery`
+_Search page query_
