@@ -68,6 +68,7 @@ const state = {
       content: 'This is the content for comment 1
     }
   }
-}```
+}
+```
 
 
