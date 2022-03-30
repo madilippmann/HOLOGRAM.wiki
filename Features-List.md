@@ -13,7 +13,7 @@ HOLOGRAM is a clone of Instagram.
     * Users can update comments on posts
     * Users can delete comments
 5. Likes
-    * Users can like the posts of other users
+    * Users can like and unlike the posts of other users
     * Users can view who has liked a post
 6. Follows 
     * Users can follow other users
