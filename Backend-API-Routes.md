@@ -36,12 +36,13 @@ _Users can follow and unfollow other users_
 * `POST /api/users/:userId/follows` 
 * `DELETE /api/users/:userId/follows`
 
-## Direct Messages (bonus)
+## Direct Messages (bonus) FIX
 _Users can send messages to other users or groups of users_
+* `GET /api/threads`
 * `GET /api/threads/:threadId`
 * `POST /api/threads` 
 
-## Hashtags
+## Hashtags (bonus)
 _Users can add hashtags to their posts_
 * `GET /api/users/:userId/posts/:postId/hashtags`
 * `POST /api/users/:userId/posts/:postId/hashtags`
