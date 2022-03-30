@@ -67,7 +67,31 @@ const state = {
       userId: 3,
       content: 'This is the content for comment 1
     }
-  }
+  },
+  threads: {
+    1: {
+      id: 1,
+      name: 'thread one',
+      ThreadParticipants: {
+        id: 2,
+        handle: 'madi_lipp_the_mann',
+        firstName: 'madi',
+        lastName: 'lippmann',
+        profileImageURL: 'https://github2.com'
+      },
+      Messages: [
+        {
+          userId: 1,
+          content: 'this is my message',
+          createdAt: '2022-03-30 10:00:00' 
+        },
+        {
+          userId: 1,
+          content: 'this is my second message',
+          createdAt: '2022-03-30 9:00:00' 
+        }
+      ]
+    }
 }
 ```
 
