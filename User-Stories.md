@@ -10,6 +10,19 @@
 * Click a button that uploads my post when I'm done
 * See my new post on my feed (redirect to feed after submission)
 
+
+
+
+#### Acceptance Criteria: I should be able to...
+* Click a button that takes me to a 'create new post' form, where I can upload my picture/video, and caption for the post
+* Receive error messages if I type too many characters or do something wrong
+* Click a button to cancel the upload if needed
+* Click a button that uploads my post when I'm done
+* See my new post on my feed (redirect to feed after submission)
+
+
+
+
 ### READ
 > As a logged in user, I want to be able to see all posts.
 #### Acceptance Criteria: I should be able to...
