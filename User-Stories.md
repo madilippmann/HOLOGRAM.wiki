@@ -37,28 +37,7 @@
 * See my post disappear off the page so that I know it's been deleted
 * Never see the post on the site again
 
-
-## 2. POST LIKES
-### CREATE
-> As a logged in user, I want to "like" a post so that I can engage with other users.
-#### Acceptance Criteria: I should be able to...
-* Click a like button on any post
-* See visual confirmation that I liked the post (or if the like didn't go through)
-
-### READ
-> As a logged in user, I want to see the amount of likes on each post so that I can behave like a conceited ape.
-#### Acceptance Criteria: I should be able to...
-* See an accurate like count on every post
-* See that I've liked a particular post or not
-
-### DELETE
-> As a logged in user, I want to unlike a post that I've previously liked.
-#### Acceptance Criteria: I should be able to...
-* Click the like button on any post that I've liked already to remove that like
-* See visual confirmation that I've removed my like
-
-
-## 3. COMMENTS
+## 2. COMMENTS
 ### CREATE
 > As a logged in user, I would like to comment on any post.
 #### Acceptance Criteria: I should be able to...
@@ -85,6 +64,27 @@
 * Click a button on any comment I've made that will allow me to change the text of my comment
 * Click a button to save the comment and a button to cancel and revert to the already existing text
 * See my comment text change if I save the new text
+
+## 3. POST LIKES
+### CREATE
+> As a logged in user, I want to "like" a post so that I can engage with other users.
+#### Acceptance Criteria: I should be able to...
+* Click a like button on any post
+* See visual confirmation that I liked the post (or if the like didn't go through)
+
+### READ
+> As a logged in user, I want to see the amount of likes on each post so that I can behave like a conceited ape.
+#### Acceptance Criteria: I should be able to...
+* See an accurate like count on every post
+* See that I've liked a particular post or not
+
+### DELETE
+> As a logged in user, I want to unlike a post that I've previously liked.
+#### Acceptance Criteria: I should be able to...
+* Click the like button on any post that I've liked already to remove that like
+* See visual confirmation that I've removed my like
+
+
 
 ## 4. FOLLOWS
 ### CREATE
