@@ -43,10 +43,10 @@
 > As a logged in user, I want to "like" a post so that I can engage with other users.
 #### Acceptance Criteria: I should be able to...
 * Click a like button on any post
-* See visual confirmation that I liked the song (or if the like didn't go through)
+* See visual confirmation that I liked the post (or if the like didn't go through)
 
 ### READ
-> As a logged in user, I want to see the amount of likes on each post so that I can behave like a primate.
+> As a logged in user, I want to see the amount of likes on each post so that I can behave like a conceited ape.
 #### Acceptance Criteria: I should be able to...
 * See an accurate like count on every post
 * See that I've liked a particular post or not
@@ -64,13 +64,13 @@
 #### Acceptance Criteria: I should be able to...
 * Type a message into an input box
 * Click a button to post that comment
-* Receive error messages if I type too many characters 88*********************FHEJADJFAS;DKJ???
+* Receive error messages if I type too many characters or if it's a whitespace comment
 * See my message on the post after it goes through
 
 ### READ
-> As a logged in user, I want to read comments that user's have made on any post.
+> As a logged in user, I want to read comments that users have made on any post.
 #### Acceptance Criteria: I should be able to...
-* See the comment poster's username, pfp, and the comment itself along with how long ago the comment was posted
+* See the comment poster's username, profile picture, and the comment itself along with how long ago the comment was posted
 
 ### DELETE
 > As a logged in user, I would like to delete any comment that I've made.
@@ -79,6 +79,12 @@
 * Cancel or confirm deletion
 * See my comment disappear after deletion
 
+### EDIT
+> As a logged in user, I would like to edit any comment that I've made.
+#### Acceptance Criteria: I should be able to...
+* Click a button on any comment I've made that will allow me to change the text of my comment
+* Click a button to save the comment and a button to cancel and revert to the already existing text
+* See my comment text change if I save the new text
 
 ## 4. FOLLOWS
 ### CREATE
@@ -97,5 +103,5 @@
 ### DELETE
 > As a logged in user, I would like to remove myself as a follower from someone I'm already following
 #### Acceptance Criteria: I should be able to...
-* Click an 'unfollow' button that will remove me from the user's followers and remove them from my follows
+* Click an 'unfollow' (this will be the same button pressed to follow) button that will remove me from the user's followers and remove them from my follows
 * See the respective followers/following count decrease
