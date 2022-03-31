@@ -14,28 +14,29 @@
 * See the new post on my profile page
 
 ### READ
-> As a logged in user, I want to be able to see all posts.
+> As a logged in user, I want to be able to see every user's posts.
 #### Acceptance Criteria: I should be able to...
-* Go to my feed and see the posts from the people that I follow
-* Go to someone's profile page (including my own) to see all of their (or my) posts
-* See the author, image, and caption of all of the posts
-* Click a post to see more details such as the post caption and comments
+* Go to my home page/feed and see the posts from the people that I follow in chronological order
+* Go to someone's profile page and see all of their posts in chronological order
+* Go to my profile page and see all of my posts in chronological order
+* See the post image/video, author, and caption of all of the posts
+* Click on a post to see more details such as the post caption and comments
 
 ### UPDATE
 > As a logged in user, I want to update a post of mine so that I can correct any mistakes I've made.
 #### Acceptance Criteria: I should be able to...
-* Click a button to take me to a form that has the existing post info there for me to edit
-* Change my posts description
+* Click a button on the post's page to take me to a form that has the existing caption there for me to edit
+* Change my post's caption
 * Receive error messages if I type too many characters
-* Cancel the edit if needed
+* Click a button to cancel the edit if needed and take me back to the post page
 * Click a button that posts the update when I'm ready
-* See a notification if my edit succeeded or not after submitting
-* See my updated post after the edit goes through
+* See a notification if my edit succeeded or not after submitting the edit
+* See my updated post on the post page once the edit goes through
 
 ### DELETE
 > As a logged in user, I want to be able to delete a post of mine.
 #### Acceptance Criteria: I should be able to...
-* Click a button that will pop up a confirmation message before completely deleting the post
+* Click a button on the post page that will pop up a confirmation message before completely deleting the post
 * Cancel or confirm deletion
 * See my post disappear off the page so that I know it's been deleted
 * Never see the post on the site again
@@ -44,29 +45,35 @@
 ### CREATE
 > As a logged in user, I would like to comment on any post.
 #### Acceptance Criteria: I should be able to...
-* Type a message into an input box
-* Click a button to post that comment
-* Receive error messages if I type too many characters or if it's a whitespace comment
-* See my message on the post after it goes through
+* Type a message into an input box on the post page
+* Click a button to post that comment after I'm done typing it
+* Receive error messages if I type too many characters or if I leave the input blank
+* See my message on the post after I hit send
+* See the input box clear my message after I hit send
+* Be notified if something went wrong while posting my comment
 
 ### READ
 > As a logged in user, I want to read comments that users have made on any post.
 #### Acceptance Criteria: I should be able to...
+* See all of a post's comments on the post page
 * See the comment poster's username, profile picture, and the comment itself along with how long ago the comment was posted
+
+### EDIT
+> As a logged in user, I would like to edit any comment that I've made.
+#### Acceptance Criteria: I should be able to...
+* Click a button on any comment I've made that will turn my comment into an editable input box
+* Change the text of my comment in that input box
+* Click a button to save the edited comment in place
+* Click a button to cancel the edit and revert back to the already existing text
+* See the newly edited comment after hitting the save button
 
 ### DELETE
 > As a logged in user, I would like to delete any comment that I've made.
 #### Acceptance Criteria: I should be able to...
 * Click a button on my message that will pop up a confirmation before completely deleting the comment
 * Cancel or confirm deletion
-* See my comment disappear after deletion
+* See my comment disappear off of the post page after deletion
 
-### EDIT
-> As a logged in user, I would like to edit any comment that I've made.
-#### Acceptance Criteria: I should be able to...
-* Click a button on any comment I've made that will allow me to change the text of my comment
-* Click a button to save the comment and a button to cancel and revert to the already existing text
-* See my comment text change if I save the new text
 
 ## 3. POST LIKES
 ### CREATE
