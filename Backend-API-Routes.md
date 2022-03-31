@@ -10,13 +10,14 @@ _Logged in users can logout_
 
 ## Users
 
-_Users can_
+_Users can update their bios, profile pictures, first names, last names, and emails_
 * `GET /api/users/:userId`
 * `PATCH /api/users/:userId`
 
 ## Posts
 _Users can create, view, edit, and delete posts_
 
+* `GET /api/posts`
 * `GET /api/posts/:postId`
 * `POST /api/posts`
 * `PATCH /api/posts/:postId`
