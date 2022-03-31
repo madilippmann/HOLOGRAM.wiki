@@ -58,7 +58,7 @@
 * See all of a post's comments on the post page
 * See the comment poster's username, profile picture, and the comment itself along with how long ago the comment was posted
 
-### EDIT
+### UPDATE
 > As a logged in user, I would like to edit any comment that I've made.
 #### Acceptance Criteria: I should be able to...
 * Click a button on any comment I've made that will turn my comment into an editable input box
