@@ -8,6 +8,12 @@ _Registered users can login_
 _Logged in users can logout_
 * `POST /logout`
 
+## Users
+
+_Users can_
+* `GET /api/users/:userId`
+* `PATCH /api/users/:userId`
+
 ## Posts
 _Users can create, view, edit, and delete posts_
 
