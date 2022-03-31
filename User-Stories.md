@@ -74,6 +74,7 @@
 * Cancel or confirm deletion
 * See my comment disappear off of the post page after deletion
 
+_STOPPED EDITING HERE, PLEASE FINISH EDITING_
 
 ## 3. POST LIKES
 ### CREATE
