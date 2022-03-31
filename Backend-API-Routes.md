@@ -36,7 +36,7 @@ _Users can follow and unfollow other users_
 * `POST /api/users/:userId/follows` 
 * `DELETE /api/users/:userId/follows`
 
-## Direct Messages (bonus) FIX
+## Direct Messages (bonus)
 _Users can send messages to other users or groups of users_
 
 ### Threads
