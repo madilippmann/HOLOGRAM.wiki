@@ -1,5 +1,5 @@
 ## Users
-_Unregistered users can signup for an account _
+_Unregistered users can signup for an account_
 * `POST /signup`
 
 _Registered users can login_
@@ -9,7 +9,7 @@ _Logged in users can logout_
 * `POST /logout`
 
 ## Posts
-_Users can create, view, edit, and delete posts
+_Users can create, view, edit, and delete posts_
 
 * `GET /api/users/:userId/posts/:postId`
 * `POST /api/users/:userId/posts`
@@ -17,7 +17,7 @@ _Users can create, view, edit, and delete posts
 * `DELETE /api/users/:userId/posts/:postId`
 
 ## Comments
-_Users can create, view, edit, and delete comments
+_Users can create, view, edit, and delete comments_
 
 * `GET /api/users/:userId/posts/:postsId/comments`
 * `POST /api/users/:userId/posts/:postsId/comments`
