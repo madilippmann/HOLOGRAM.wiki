@@ -18,6 +18,6 @@ HOLOGRAM is a clone of Instagram.
 5. Follows 
     * Users can follow other users
     * Users can view other users' followers/following lists
-6. Hashtags (Bonus)
-7. Direct Messaging (Bonus)
+6. Direct Messaging (Bonus)
+7. Hashtags (Bonus)
 8. Search (Bonus)
