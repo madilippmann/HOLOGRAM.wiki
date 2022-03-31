@@ -10,7 +10,7 @@
 ## Profile Page
 ![profile](https://user-images.githubusercontent.com/66145354/160985179-0446b394-dcbb-4b6e-85f8-e80e9ceaa92e.png)
 
-## Individual Post Page
+## Individual Post Modal
 ![post](https://user-images.githubusercontent.com/66145354/160985186-7d328548-12e7-414f-ba97-a47502f51ff3.png)
 
 ## Upload Post Page
@@ -22,6 +22,6 @@
 ## Search Page
 ![search](https://user-images.githubusercontent.com/66145354/160985210-70f067f2-9508-4a76-8864-ebe7e463e33f.png)
 
-## Settings Page
+## Settings Modal
 ![settings](https://user-images.githubusercontent.com/66145354/160985218-d402783d-54f6-4588-9bb5-21c074827818.png)
 
