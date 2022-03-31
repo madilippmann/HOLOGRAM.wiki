@@ -80,20 +80,23 @@
 ### CREATE
 > As a logged in user, I want to "like" a post so that I can engage with other users.
 #### Acceptance Criteria: I should be able to...
-* Click a like button on any post
+* See a like button next to every post in the home/feed page
+* See a like button on the post page
+* Click the like button on any post
 * See visual confirmation that I liked the post (or if the like didn't go through)
 
 ### READ
 > As a logged in user, I want to see the amount of likes on each post so that I can behave like a conceited ape.
 #### Acceptance Criteria: I should be able to...
 * See an accurate like count on every post
-* See that I've liked a particular post or not
+* See that I've liked a particular post or not on the home/feed page and the post page
 
 ### DELETE
 > As a logged in user, I want to unlike a post that I've previously liked.
 #### Acceptance Criteria: I should be able to...
-* Click the like button on any post that I've liked already to remove that like
+* Click the like button on any post that I've already liked in order to remove that like
 * See visual confirmation that I've removed my like
+* Never see my like again on both the post page and the feed page until I like it again
 
 
 
