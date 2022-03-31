@@ -89,7 +89,7 @@
 > As a logged in user, I want to see the amount of likes on each post so that I can behave like a conceited ape.
 #### Acceptance Criteria: I should be able to...
 * See an accurate like count on every post
-* See that I've liked a particular post or not on the home/feed page and the post page
+* See that I've liked a particular post or not on the home/feed page as well as the post page
 
 ### DELETE
 > As a logged in user, I want to unlike a post that I've previously liked.
@@ -97,6 +97,7 @@
 * Click the like button on any post that I've already liked in order to remove that like
 * See visual confirmation that I've removed my like
 * Never see my like again on both the post page and the feed page until I like it again
+* See the like count decrement on the post page and the home/feed page
 
 
 
@@ -104,18 +105,23 @@
 ### CREATE
 > As a logged in user, I want to follow other users so that I can see their posts in my feed.
 #### Acceptance Criteria: I should be able to...
-* Click a 'follow' button that adds me as a follower of the other user
+* See a 'follow' button on any users profile page
+* Click the follow button to add me as a follower of the specified user
 * See visual confirmation that my follow went through
-* See my account in their 'followers' list and see them in my 'follows' list
+* See my account in their 'followers' list
+* See that user in my 'follows' list
 
 ### READ
 > As a logged in user, I would like to see myself and other user's follow and following count.
 #### Acceptance Criteria: I should be able to...
 * Go to a user's page and see the number of followers they have and how many people they're following
 * See my follow/following count on my profile page
+* Click on any user's followers count on their profile page to see a list of users that are following that user
+* Click on any user's following count on their profile page to see list of users that user is following
 
 ### DELETE
-> As a logged in user, I would like to remove myself as a follower from someone I'm already following
+> As a logged in user, I would like to remove myself as a follower from someone I'm already following.
 #### Acceptance Criteria: I should be able to...
-* Click an 'unfollow' (this will be the same button pressed to follow) button that will remove me from the user's followers and remove them from my follows
-* See the respective followers/following count decrease
+* Click an 'unfollow' (same button pressed to follow) button that will remove me from the user's followers and remove them from my follows
+* See the respective followers/following count decrement on both their profile page and my own
+* No longer see their posts in my feed
