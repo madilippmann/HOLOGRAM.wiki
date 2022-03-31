@@ -22,3 +22,4 @@ HOLOGRAM is a clone of Instagram.
 8. Direct Messaging (Bonus)
 9. AWS S3 Upload (Bonus)
 10. Search (Bonus)
+11. Stories
