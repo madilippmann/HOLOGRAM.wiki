@@ -12,8 +12,6 @@ _Users can update their bios, profile pictures, first names, last names, and ema
 * `GET /api/users/:userId`
 * `PUT /api/users/:userId`
 
-_ Users can search other users_
-* `GET /api/users/:searchQuery`
 
 ## Posts
 _Users can create, view, edit, and delete posts_
@@ -44,12 +42,12 @@ _Users can follow and unfollow other users_
 ## Direct Messages (bonus)
 _Users can send messages to other users or groups of users_
 
-### Threads
+### Threads (bonus)
 * `GET /api/threads`
 * `GET /api/threads/:threadId`
 * `POST /api/threads` 
 
-### Messages
+### Messages (bonus)
 * `GET /api/threads/:threadId/messages`
 * `POST /api/threads/:threadId/messages`
 
@@ -59,3 +57,8 @@ _Users can add hashtags to their posts_
 * `POST /api/posts/:postId/hashtags`
 * `PUT /api/posts/:postId/hashtags/:hashtagId`
 * `DELETE /api/posts/:postId/hashtags/:hashtagId`
+
+
+## Search (bonus)
+_Users can search other users, their tags, and posts_
+* `GET /api/search/:searchQuery`
