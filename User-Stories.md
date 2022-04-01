@@ -1,6 +1,6 @@
 ## 1. POSTS
 ### CREATE
-> As a logged in user, I would like to make a post so that I can share my life with everyone.
+> As a logged in user, I would like to make a post so that I can share my day with other people.
 #### Acceptance Criteria: I should be able to...
 * Click a button on the home/feed page that takes me to a 'create new post' form
 * Click a button on my user page that takes me to a 'create new post' form
