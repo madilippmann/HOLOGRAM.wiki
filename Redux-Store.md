@@ -67,20 +67,6 @@ const state = {
                 postId: 1,
                 userId: 2
             },
-            comments: [
-                {
-                    id: 1,
-                    postId: 1,
-                    userId: 2,
-                    content: 'This is the content for comment 1'
-                },
-                {
-                    id: 2,
-                    postId: 1,
-                    userId: 3,
-                    content: 'This is the content for comment 2'
-                }
-            ]
         },
         2: {
             id: 2,
@@ -93,6 +79,20 @@ const state = {
             }
         }
     },
+    comments: [
+        {
+             id: 1,
+             postId: 1,
+             userId: 2,
+             content: 'This is the content for comment 1'
+        },
+        {
+             id: 2,
+             postId: 1,
+             userId: 3,
+             content: 'This is the content for comment 2'
+        }
+    ],
     threads: {
         1: {
             id: 1,
