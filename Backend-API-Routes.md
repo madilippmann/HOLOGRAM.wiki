@@ -10,7 +10,7 @@ _Logged in users can logout_
 
 _Users can update their bios, profile pictures, first names, last names, and emails_
 * `GET /api/users/:userId`
-* `PATCH /api/users/:userId`
+* `PUT /api/users/:userId`
 
 ## Posts
 _Users can create, view, edit, and delete posts_
@@ -18,7 +18,7 @@ _Users can create, view, edit, and delete posts_
 * `GET /api/posts`
 * `GET /api/posts/:postId`
 * `POST /api/posts`
-* `PATCH /api/posts/:postId`
+* `PUT /api/posts/:postId`
 * `DELETE /api/posts/:postId`
 
 ## Comments
@@ -26,7 +26,7 @@ _Users can create, view, edit, and delete comments_
 
 * `GET /api/posts/:postsId/comments`
 * `POST /api/posts/:postsId/comments`
-* `PATCH /api/posts/:postsId/comments/:commentId`
+* `PUT /api/posts/:postsId/comments/:commentId`
 * `DELETE /api/posts/:postsId/comments/:commentId`
 
 ## Likes
@@ -54,5 +54,5 @@ _Users can send messages to other users or groups of users_
 _Users can add hashtags to their posts_
 * `GET /api/posts/:postId/hashtags`
 * `POST /api/posts/:postId/hashtags`
-* `PATCH /api/posts/:postId/hashtags/:hashtagId`
+* `PUT /api/posts/:postId/hashtags/:hashtagId`
 * `DELETE /api/posts/:postId/hashtags/:hashtagId`
