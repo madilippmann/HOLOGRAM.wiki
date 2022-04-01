@@ -8,8 +8,6 @@ _Registered users can login_
 _Logged in users can logout_
 * `POST /logout`
 
-## Users
-
 _Users can update their bios, profile pictures, first names, last names, and emails_
 * `GET /api/users/:userId`
 * `PATCH /api/users/:userId`
