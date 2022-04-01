@@ -13,7 +13,7 @@ _Users can update their bios, profile pictures, first names, last names, and ema
 * `PUT /api/users/:userId`
 
 _ Users can search other users_
-* `GET /api/users`
+* `GET /api/users/:searchQuery`
 
 ## Posts
 _Users can create, view, edit, and delete posts_
