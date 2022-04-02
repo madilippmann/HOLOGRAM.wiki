@@ -64,8 +64,10 @@ const state = {
             postImageURL: 'https://github4.com',
             caption: 'This is the caption',
             likes: {
-                postId: 1,
-                userId: 2
+                [
+                    postId: 1,
+                    userId: 2
+                ]
             },
             comments: [
                  {
