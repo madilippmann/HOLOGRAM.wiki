@@ -64,25 +64,27 @@ const state = {
             postImageURL: 'https://github4.com',
             caption: 'This is the caption',
             likes: {
-                [
+                1: {
                     postId: 1,
                     userId: 2
-                ]
+                }, 
+                allLikes: [...state.posts[postId].likes]
             },
-            comments: [
-                 {
+            comments: {
+                 1: {
                      id: 1,
                      postId: 1,
                      userId: 2,
                      content: 'This is the content for comment 1'
                  },
-                 {
+                 2: {
                      id: 2,
                      postId: 1,
                      userId: 3,
                      content: 'This is the content for comment 2'
-                 }
-           ],
+                 },
+                 allComments: [...state.posts[postId].comments]
+           },
         },
         2: {
             id: 2,
@@ -90,8 +92,11 @@ const state = {
             postImageURL: 'https://github5.com',
             caption: 'This is the caption for post 2',
             likes: {
-                postId: 2,
-                userId: 3
+               3: {
+                   postId: 2,
+                   userId: 3
+               }, 
+               allLikes: [...state.posts[postId].likes]
             }
         }
     },
