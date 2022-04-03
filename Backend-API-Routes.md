@@ -25,14 +25,14 @@ _Users can create, view, edit, and delete posts_
 ## Comments
 _Users can create, view, edit, and delete comments_
 
-* `GET /api/posts/:postsId/comments`
-* `POST /api/posts/:postsId/comments`
-* `PUT /api/posts/:postsId/comments/:commentId`
-* `DELETE /api/posts/:postsId/comments/:commentId`
+* `GET /api/posts/:postId/comments`
+* `POST /api/posts/:postId/comments`
+* `PUT /api/posts/:postId/comments/:commentId`
+* `DELETE /api/posts/:postId/comments/:commentId`
 
 ## Likes
 _Users can like and unlike posts_
-* `POST /api/posts/:postsId/like` 
+* `POST /api/posts/:postId/like` 
 
 ## Follows
 _Users can follow and unfollow other users_
