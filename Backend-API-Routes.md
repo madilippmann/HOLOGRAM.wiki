@@ -36,8 +36,7 @@ _Users can like and unlike posts_
 
 ## Follows
 _Users can follow and unfollow other users_
-* `GET /api/follows`
-* `POST /api/follows` 
+* `POST /api/follow` 
 
 ## Direct Messages (bonus)
 _Users can send messages to other users or groups of users_
