@@ -9,25 +9,22 @@ const state = {
         profileImageURL: 'https://github.com',
         private: false,
     },
-    users: {
-        2: {
-            id: 2,
-            handle: 'madi_lipp_the_mann',
-            firstName: 'madi',
-            lastName: 'lippmann',
-            email: 'madi@madi.com',
-            profileImageURL: 'https://github2.com',
-            private: true,
-            follows: {
-                1: {
-                    userId: 1,
-                    firstName: 'Alec',
-                    lastName: 'Keeler',
-                    handle: 'alec_and_his_chair',
-                    profileImageURL: 'https://aws.image.com'
-                },
-                length: { length: 1 }
-            }
+    user: {
+           id: 2,
+           handle: 'madi_lipp_the_mann',
+           firstName: 'madi',
+           lastName: 'lippmann',
+           profileImageURL: 'https://github2.com',
+           private: true,
+           follows: {
+               1: {
+                   userId: 1,
+                   firstName: 'Alec',
+                   lastName: 'Keeler',
+                   handle: 'alec_and_his_chair',
+                   profileImageURL: 'https://aws.image.com'
+               },
+               length: { length: 1 }
             ,
             followers: {
                 4: {
