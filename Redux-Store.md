@@ -47,15 +47,6 @@ const state = {
                 length: { length: 2 }
             }
         }, 
-        3: {
-            id: 3,
-            handle: 'kevin_the_reverse',
-            firstName: 'kevlar',
-            lastName: 'willpramayo',
-            email: 'kev@kev.com',
-            profileImageURL: 'https://github3.com',
-            private: false
-        },
     },
     posts: {
         1: {
