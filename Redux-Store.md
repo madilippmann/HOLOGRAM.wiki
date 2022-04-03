@@ -17,32 +17,8 @@ const state = {
            profileImageURL: 'https://github2.com',
            private: true,
            follows: {
-               1: {
-                   userId: 1,
-                   firstName: 'Alec',
-                   lastName: 'Keeler',
-                   handle: 'alec_and_his_chair',
-                   profileImageURL: 'https://aws.image.com'
-               },
-               length: { length: 1 }
-            ,
-            followers: {
-                4: {
-                    userId: 4,
-                    firstName: 'Alec',
-                    lastName: 'Keeler',
-                    handle: 'alec_and_his_chair',
-                    profileImageURL: 'https://aws.image.com'
-                },
-                5: {
-                    userId: 5,
-                    firstName: 'Caleb',
-                    lastName: 'Braaten',
-                    handle: 'blockchain4babiez',
-                    profileImageURL: 'https://aws.image2.com'
-                },
-                length: { length: 2 }
-            }
+                following: [user.to_dict() for user in users], 
+                followers: [user.to_dict() for user in users]
         }, 
     },
     posts: {
