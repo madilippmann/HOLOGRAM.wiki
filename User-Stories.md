@@ -30,7 +30,6 @@
 * Receive error messages if I type too many characters
 * Click a button to cancel the edit if needed and take me back to the post page
 * Click a button that posts the update when I'm ready
-* See a notification if my edit succeeded or not after submitting the edit
 * See my updated post on the post page once the edit goes through
 
 ### DELETE
