@@ -1,4 +1,4 @@
-```
+
 const state = {
     session: {
         id: 1,
@@ -31,8 +31,7 @@ const state = {
                 1: {
                     postId: 1,
                     userId: 2
-                }, 
-                allLikes: [...state.posts[postId].likes]
+                }
             },
             comments: {
                  1: {
@@ -46,8 +45,7 @@ const state = {
                      postId: 1,
                      userId: 3,
                      content: 'This is the content for comment 2'
-                 },
-                 allComments: [...state.posts[postId].comments]
+                 }
            },
         },
         2: {
@@ -59,8 +57,7 @@ const state = {
                3: {
                    postId: 2,
                    userId: 3
-               }, 
-               allLikes: [...state.posts[postId].likes]
+               }            
             }
         }
     },
@@ -90,7 +87,4 @@ const state = {
         }
     }
 }
-
-```
-
 
