@@ -1,4 +1,4 @@
-
+```
 const state = {
     session: {
         id: 1,
@@ -87,4 +87,4 @@ const state = {
         }
     }
 }
-
+```
